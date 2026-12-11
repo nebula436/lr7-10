@@ -1,0 +1,5 @@
+body { position: relative; padding: 90px 16px 24px; min-height: 100vh; box-sizing: border-box; }
+.lab-navigation { position: absolute; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; background: #fff; border-bottom: 1px solid #dce3ee; font: 14px/1.4 Arial, sans-serif; color: #53647b; }
+.lab-navigation a { display: inline-flex; align-items: center; text-decoration: none; color: #2456d6; font-weight: 700; padding: 8px 10px; border: 1px solid #dce3ee; border-radius: 8px; }
+.lab-navigation a:hover { background: #e7efff; }
+@media (max-width: 400px) { .lab-navigation { padding: 12px; } }

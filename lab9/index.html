@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра в 21</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../js/navigation.js" defer></script>
+</head>
+<body>
+
+
+    <div class="container">
+        <div class="game-area">
+            <div class="player">
+                <h3 id="userName">User</h3>
+                <div class="score-box" id="userScore">0</div>
+                <div class="card-slot">
+                    <img src="PNG-cards-1.3/6_of_spades.png" id="userCardImg" alt="Карта гравця" style="display: none;">
+                    <span id="userCardPlaceholder">Карта</span>
+                </div>
+            </div>
+
+
+            <div class="controls">
+                <p id="attemptText">Спроба 0 з 3</p>
+                <button id="generateBtn">Generate</button>
+            </div>
+
+
+            <div class="player">
+                <h3>Computer</h3>
+                <div class="score-box" id="computerScore">0</div>
+                <div class="card-slot">
+                    <img src="PNG-cards-1.3/6_of_spades.png" id="computerCardImg" alt="Карта комп'ютера" style="display: none;">
+                    <span id="computerCardPlaceholder">Карта</span>
+                </div>
+            </div>
+        </div>
+
+
+        <p id="message" aria-live="polite">Натисніть Generate для початку гри.</p>
+        <button id="resetBtn" style="display: none;">Грати знову</button>
+    </div>
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
